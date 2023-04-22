@@ -33,3 +33,15 @@ Hardware Layers (Physical, Data link, Network, Session)  Software Layers (Transp
 
 ***
 
+4. How can the OSI model be used in troubleshooting?
+
+The OSI model can be used as a template as it gives an order how information is processed. So troubleshooting can start at the very top, which  will be the Physical layer then work it all the way until the problem is resolved.
+
+***
+
+WIRESHARK
+
+1. What is Wireshark? 
+
+Wireshark is a network analyzer tool that captures packets from a network connection.
+
