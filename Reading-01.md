@@ -11,4 +11,25 @@ It stands for Open System Interconnection.
 2. List the 7 layers of the OSI model and what each one is responsible for.
 
 a. Physical Layer - Physical connection between the devices
-b. 
+
+b. Data Link layer - Node-to-node delivery of the message. To make sure data transfer is error-free from one node to another, over the physical layer.
+
+c. Network Layer - Transmission of data from one host to the other located in different networks. Also functions of the network layer are Routing and Logical Addressing.
+
+d. Transport Layer - It transport provides services to the application layer and takes services from the network layer. Segments (Data in the Transport Layer) are responsible for the End to End Delivery of the complete message.
+
+e. Session Layer - It is responsible for the establishment of connection, maintenance of sessions, and authentication, and also ensures security.
+
+f. Presentation Layer - The data from the application layer is extracted here and manipulated as per the required format to transmit over the network. It also Encrypt and Decrypt data, along with compression.
+
+g. Application Layer - Here it produce the data, which then has to be transferred over the network. This layer also serves as a window for the application services to access the network and for displaying the received information on screen.
+
+***
+
+3. Distinguish which layers are the “hardware layers”, and which layers are the “software layers”. What does that even mean?
+
+Hardware Layers (Physical, Data link, Network, Session)  Software Layers (Transport, Presentation, Application). Hardware Layers are connections that are made from physical hardware devices and Software Layers connections are made within the software/networking side.
+
+
+***
+
