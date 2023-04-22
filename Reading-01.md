@@ -10,4 +10,5 @@ It stands for Open System Interconnection.
 
 2. List the 7 layers of the OSI model and what each one is responsible for.
 
-a. Physical Layer - physical connection between the devices
+a. Physical Layer - Physical connection between the devices
+b. 
