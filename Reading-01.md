@@ -55,3 +55,4 @@ A packet is a small segment of a larger message of data sent over computer netwo
 
 3. What 3 high-level things does Wireshark accomplish? How could these be used for nefarious purposes? For benevolent purposes?
 
+It can capture entire streams of traffic (thousands of packets). It can filter live data and can also visualize entire conversations and network streams. Nefariously, it can be used by users looking to extract sensitive data for harmful use. It can also be used for good, as it can help locate harmful packets within a network. 
