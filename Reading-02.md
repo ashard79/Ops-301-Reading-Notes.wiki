@@ -29,16 +29,14 @@ List and describe the ports used for the following:
 
 Telnet - Port 23. It acts as terminal which accepts any keystrokes from the keyboard, interpret them and display output on screen.
 
-SSH - 
+SSH - Port 22. It serves as a method for remote log in.
 
-DNS
+DNS - Port 53. Its used for communication between a DNS client and server.
 
-SMTP
+SMTP - Port 587. This port is used for encrypted email transmissions. 
 
-HTTP
+HTTP - Port 80. Used commonly for internet communication to send and receive unencrypted data.
 
-HTTPS
-
-RDP
+RDP - 
 
 Ping
