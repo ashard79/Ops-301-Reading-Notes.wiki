@@ -21,6 +21,7 @@ The first is Open/Accepted. The computer will ask if there is anything it can do
 ***
 
 4. What is the difference between TCP and UDP?
+
 TCP stands for Transmission Control Protocol and UDP stands for User datagram Protocol. The differences between the two are TCP sends packets in order with error checking and verification, while UDP moves much faster than TCP without error checking. UDP is used mostly for Live streaming and Online-Gaming. 
 
 ***
@@ -37,6 +38,8 @@ SMTP - Port 587. This port is used for encrypted email transmissions.
 
 HTTP - Port 80. Used commonly for internet communication to send and receive unencrypted data.
 
-RDP - 
+HTTPS - Port 443. Same as HTTP but the data is secured.
 
-Ping
+RDP - Port 3389. It a Microsoft protocol that enables remote connections to other computers.
+
+Ping - Ping uses the ICMP protocol which doesn't have ports. It is a tool used for quality measurements of a Internet connection.
