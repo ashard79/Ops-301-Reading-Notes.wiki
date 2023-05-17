@@ -22,10 +22,17 @@ According to the read the NAS sends authentication requests to the ACS server an
 RADIUS Concepts
 1. What are the benefits of using RADIUS for authentication and authorization?
 
+RADIUS can connect to a network through a network access server (NAS), in which NAS queries the authentication server to get authentication, authorization and configuration information about the remote user.
 
+***
 
 2. What is RADIUS and what does it stand for?
 
+RADIUS (Remote Authentication Dial-In User Service) is a client-server protocol that enables remote access communicate with a central server to authenticate dial-in users.
+
+***
+
 3. Research: What encryption algorithms does RADIUS use?
 
- 
+According to the internet, The RADIUS protocol transmits obfuscated passwords using a shared secret and the MD5 hashing algorithm. MD5 ((Message Digest Algorithm 5) is a widely used cryptographic hash function that takes an input (message) and produces a fixed-size 128-bit (16-byte) hash value, typically represented as a 32-character hexadecimal number. Chat GPT explains "MD5 is considered to be a weak hashing algorithm from a security standpoint. Over time, significant vulnerabilities have been discovered, making it susceptible to collision attacks and pre-image attacks."
+
