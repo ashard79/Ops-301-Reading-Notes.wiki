@@ -22,4 +22,4 @@ Network traffic mirroring can be used to detect potential security threats. It c
  
 4. Are there any legal or ethical considerations when using network traffic mirroring?
 
-It is deemed unethical to monitor network traffic without permission from the source. Such actions can be harmful 
+It is deemed unethical to monitor network traffic without permission from the source. Such actions can be harmful if the user has bad intentions. Having info on traffic flow, packet info can show vulnerabilities within a network. 
