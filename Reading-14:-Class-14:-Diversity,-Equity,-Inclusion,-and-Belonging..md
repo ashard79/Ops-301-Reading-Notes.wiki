@@ -28,5 +28,5 @@ They perform better due to having to pick from a larger pool of people who are t
 
 5. Give an example of how a diverse company can serve a diverse user base or vise-versa.
 
-
+I feel a diverse company can serve a user base by implementing programs within their community that can give young people a head start and basic skills that they can carry with them into the future. These such programs are great ways to fish out young talent simply because a chance was truly giving to them as the company will have customer for life or a future asset for the company.
 
